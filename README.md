@@ -1,3 +1,5 @@
+DEPLOYED LIVE PROJECT LINK: https://ecommerce-admin-dashboard-cdc-rr6o.vercel.app/products
+
 # E-commerce Admin Dashboard
 
 A server-side rendered (SSR) admin dashboard for managing e-commerce products, orders, and analytics.
